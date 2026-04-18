@@ -1,0 +1,57 @@
+.menu {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    margin: 10px;
+}
+
+
+.ram {
+  
+  background: url("https://www.tedtodd.co.uk/wp-content/uploads/2025/11/Ted-Todd-London-DC-1.png") ;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  padding: 25%;
+  
+}
+
+.man {
+  background: rgb(255, 255, 255);
+  padding: 20px 30px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+ 
+}
+
+
+h2 {
+  font-size: 22px;
+  color: #4a90a4;
+  font-weight: 300;
+}
+
+
+button{
+  background: #2da4d7;
+  color: #fff;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #1c8bb5;
+}
